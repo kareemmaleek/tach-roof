@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ebebeb;
+  --textColor: #2a2a2a;
+  --primaryColor: #1d4afe;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--textColor);
+
+  --font-body: var(--font-dm-sans);
+  --font-brand: var(--font-league-gothic);
+}
+
+body {
+  background: var(--background);
+  color: var(--textColor);
+  font-family: var(--font-body), sans-serif;
+}
